@@ -4,38 +4,49 @@
 
 ---
 
-<!-- Afegeix un bloc per cada tasca realitzada aquest mes. -->
+## Tasca 1 — Correccions finals i millores d'ordenació al Commissioning Web
 
-## Tasca 1 — [NOM DE LA TASCA]
+**Durada:** 1 setmana
+**Persones implicades:** Jan Martínez
 
-**Data(es):** [dd/mm/aaaa]
-**Durada:** [X hores]
-**Persones implicades:** [Noms i rols]
+Durant el febrer vaig tancar la fase principal de desenvolupament del commissioning web amb una darrera versió (v1.1.12.1) que incloïa la correcció d'alguns errors de text i un canvi en l'ordenació de les comandes de venda, que ara es mostren de més recent a més antic per facilitar la feina dels usuaris. Tot i ser canvis aparentment menors, l'ordenació correcta és molt important per als equips que gestionen volums elevats de commissionings.
 
-[DESCRIPCIÓ TÈCNICA DE LA TASCA. Explica en què consistia, quins passos has seguit i quin era l'output esperat.]
+Per fer aquesta tasca he aplicat coneixements de SQL (ORDER BY i gestió de dates) apresos a l'institut, aplicats al context concret del commissioning web.
 
-Per fer aquesta tasca he aplicat coneixements apresos a l'institut, concretament [CONEIXEMENTS DE L'INSTITUT]. A l'empresa m'han ensenyat [CONEIXEMENTS APRESOS A L'EMPRESA]. He adquirit nous coneixements que no havia vist a l'institut, com ara [CONEIXEMENTS NOUS: tècnics i maneres de treballar].
+He consolidat la capacitat d'identificar millores d'usabilitat a partir del feedback dels usuaris i de traduir-les en canvis concrets i ben delimitats al codi.
 
-Els coneixements adquirits a l'institut han tingut un grau d'utilitat [ALT / MITJÀ / BAIX], ja que [JUSTIFICACIÓ].
+Els coneixements de l'institut han estat d'utilitat alta per a la part de SQL, que era directament aplicable a la millora d'ordenació.
 
-Aquesta tasca es relaciona amb les activitats [ACTIVITATS DEL PLA BID] del pla d'activitats del cicle, perquè [JUSTIFICACIÓ DE LA RELACIÓ].
-
-Quant a la valoració de la tasca, considero que té una importància [ALTA / MITJANA / BAIXA] dins l'empresa perquè [JUSTIFICACIÓ], i ha estat [VALORACIÓ] per al meu aprenentatge, ja que [COMPETÈNCIES ADQUIRIDES].
+La valoració de la tasca és que té una importància mitjana dins l'empresa, ja que millora l'experiència d'ús d'una eina ja en producció. Per al meu aprenentatge ha servit per tancar el cicle complet del projecte: des del disseny inicial fins al refinament basat en l'ús real.
 
 ---
 
-## Tasca 2 — [NOM DE LA TASCA]
+## Tasca 2 — Finalització de la integració dels programes amb el Commissioning
 
-**Data(es):** [dd/mm/aaaa]
-**Durada:** [X hores]
-**Persones implicades:** [Noms i rols]
+**Durada:** 3 setmanes
+**Persones implicades:** Jan Martínez, David B., Miguel Ángel L.
 
-[DESCRIPCIÓ TÈCNICA.]
+Durant el febrer vam acabar la integració iniciada al gener. Un cop implementada la automatització, vam fer proves exhaustives a la línia de producció per assegurar que els programes llegien correctament les configuracions i que el procés de verificació automàtic funcionava sense errors. Vam haver de resoldre casos especials, com ara equips que arriben a producció sense commissioning associat, i vam ajustar la lògica de consulta per gestionar correctament les línies SIM.
 
-Per fer aquesta tasca he aplicat [CONEIXEMENTS DE L'INSTITUT]. A l'empresa he après [CONEIXEMENTS NOUS].
+Per fer aquesta tasca he aplicat tots els coneixements de C#, SQL i depuració acumulats durant l'estada, integrant-los en un sistema complex que combina aplicacions de Windows Forms amb una base de dades compartida amb una aplicació web.
 
-Els coneixements de l'institut han estat d'utilitat [ALTA / MITJANA / BAIXA] perquè [JUSTIFICACIÓ].
+He consolidat la capacitat de treballar en equip en un projecte tècnic complex, coordinant-me amb el David i el Miguel Ángel per integrar parts desenvolupades en paral·lel sense conflictes.
 
-Aquesta tasca es relaciona amb [ACTIVITATS BID] perquè [JUSTIFICACIÓ].
+Els coneixements de l'institut han estat d'utilitat alta, especialment SQL i la lògica de programació estructurada.
 
-La valoració de la tasca és [VALORACIÓ: importància dins l'empresa, impacte en el teu aprenentatge, competències adquirides].
+La valoració de la tasca és que té una importància molt alta dins l'empresa: amb aquesta integració, tot el cicle de commissioning queda automatitzat. El client introdueix les configuracions a la web, producció les rep automàticament als programes i les aplica i verifica sense intervenció manual, eliminant els errors que es produïen amb el procés basat en Excel. Per al meu aprenentatge ha estat una de les tasques més completes, ja que ha unit tot el que he après durant l'estada en un resultat tangible i funcional.
+
+---
+
+## Tasca 3 — Resolució d'incidències a producció
+
+**Durada:** Paral·lel al treball sobre el commissioning web
+**Persones implicades:** Jan Martínez
+
+Durant tot el mes vaig continuar donant suport a la línia de producció resolent incidències amb els programes de configuració i verificació.
+
+Per fer aquesta tasca he aplicat les tècniques de depuració consolidades durant tota l'estada.
+
+Els coneixements de l'institut han estat d'utilitat mitjana.
+
+La valoració de la tasca és que té una importància alta dins l'empresa i per a mi ha representat la consolidació definitiva de la capacitat de resoldre problemes tècnics en un entorn industrial de manera autònoma i eficient.

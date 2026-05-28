@@ -35,7 +35,7 @@ El meu lloc de treball habitual és l'**oficina del departament d'IDP**, on esti
 
 ![Escriptori](imatges/escriptori.jpg)
 
-A més del treball d'oficina, també he intervingut regularment a la **zona de producció** per resoldre incidències que requerien presència directa a la línia de muntatge.
+A més del treball d'oficina, també he intervingut regularment a la **zona de producció** per resoldre incidències que requerien presència directa a la línia de verificació.
 
 Les instal·lacions de Circontrol inclouen oficines, laboratoris i una àmplia zona de producció. Per al meu treball dia a dia disposo d'un portàtil **Dynabook TECRA A50-J**, equipat amb un processador Intel Core i7-1165G7 d'11a generació a 2,80 GHz, 16 GB de RAM i un SSD NVMe de 512 GB. Pel que fa al programari, faig servir el paquet Microsoft 365, **Visual Studio** per als projectes en C# i VB.NET, i **Visual Studio Code** per a la resta de llenguatges.
 
