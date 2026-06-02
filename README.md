@@ -76,7 +76,7 @@ Durant tota l'estada no he tingut cap problema destacable. Tant la relació amb 
 
 Aquesta ha estat una experiència molt positiva, tant a nivell professional com personal. Des del primer dia em van tractar com un membre més de l'equip, i això va facilitar molt l'adaptació inicial. Vaig aprendre C# des de zero amb l'ajuda del David, i en pocs mesos ja podia afrontar tasques de manera força autònoma, sense deixar de tenir el suport de l'equip quan el necessitava.
 
-El que més valoro és la confiança que m'han dipositat: em van donar la responsabilitat de portar endavant un projecte propi —l'eina de [*commissioning web*](https://github.com/jan.martinez/SUBSTITUEIX-PEL-NOM-DEL-REPO)— i vaig poder prendre les decisions tècniques i creatives que em semblaven correctes. Aquella autonomia m'ha fet créixer com a programador d'una manera que difícilment hauria pogut aconseguir únicament a l'aula.
+El que més valoro és la confiança que m'han dipositat: em van donar la responsabilitat de portar endavant un projecte propi —l'eina de [*commissioning web*](https://github.com/jmartinez-99/commissioning-web)— i vaig poder prendre les decisions tècniques i creatives que em semblaven correctes. Aquella autonomia m'ha fet créixer com a programador d'una manera que difícilment hauria pogut aconseguir únicament a l'aula.
 
 Em fa una certa pena haver de deixar l'empresa i l'equip, però entenc que en aquest moment no hi ha vacants disponibles. Malgrat tot, sé que ha sigut una de les millors decisions que he pres durant el cicle.
 
