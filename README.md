@@ -1,5 +1,11 @@
 # Memòria de l'Estada en Empresa — Formació Dual
 
+## Vídeo de presentació
+
+[Veure vídeo](https://drive.google.com/file/d/19XpIJspZV8oC1WCA2HU4txq28cTKh59o/view?usp=sharing)
+
+---
+
 ## Presentació
 
 Em dic Jan Martínez Pérez i visc a Terrassa. Estic cursant el Grau Superior de Desenvolupament d'Aplicacions Multiplataforma (DAM) a l'Institut Nicolau Copèrnic, un centre educatiu situat al barri de Can Boada de Terrassa. A més del DAM, el centre ofereix ESO, Batxillerat, el Grau Mitjà de Sistemes Microinformàtics i Xarxes, i els Graus Superiors de DAW (Desenvolupament d'Aplicacions Web) i ASIX (Administració de Sistemes Informàtics en Xarxa).
